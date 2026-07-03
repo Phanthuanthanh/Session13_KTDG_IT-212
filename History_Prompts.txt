@@ -1,0 +1,19 @@
+Prompt 1: Hãy chọn một chủ đề hệ thống quản lý phù hợp cho bài tập, đảm bảo có ít nhất 3 module cốt lõi và ít nhất 3 actor khác nhau.
+
+Prompt 2: Với chủ đề đã chọn, hãy liệt kê phạm vi hệ thống, mục tiêu nghiệp vụ, các giả định ban đầu và ranh giới hệ thống theo kiểu SRS.
+
+Prompt 3: Hãy xác định các actor, mô tả vai trò của từng actor và ánh xạ chúng với các nhu cầu sử dụng thực tế trong hệ thống.
+
+Prompt 4: Hãy xây dựng danh sách functional requirements theo dạng đánh số, chia rõ theo module để dễ truy vết từ actor sang chức năng.
+
+Prompt 5: Hãy bổ sung non-functional requirements, business rules, dữ liệu chính và các trạng thái nghiệp vụ quan trọng của hệ thống.
+
+Prompt 6: Hãy thiết kế luồng use case tiêu biểu cho từng actor chính, nêu precondition, main flow, alternate flow và postcondition.
+
+Prompt 7: Hãy đề xuất kiến trúc hệ thống mức cao, phân lớp module, luồng dữ liệu giữa các thành phần và các tích hợp bên ngoài.
+
+Prompt 8: Hãy vẽ mô hình ERD ở mức hợp lý cho đề tài, bảo đảm thể hiện đúng quan hệ 1-N và N-N, đồng thời chỉ ra khóa chính và khóa ngoại.
+
+Prompt 9: Hãy kiểm tra lại tính nhất quán giữa actor, use case, functional requirements, kiến trúc và ERD; nếu thiếu thì bổ sung.
+
+Prompt 10: Hãy biên tập lại tài liệu SRS theo cấu trúc chuẩn, ngắn gọn nhưng đủ ý, văn phong học thuật, không chèn câu mẫu AI và không để sót mục bắt buộc.
